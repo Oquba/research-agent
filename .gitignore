@@ -1,0 +1,16 @@
+# Environment
+.env
+
+# Vector database (auto-generated on first run)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
